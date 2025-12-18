@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body id="body">
+    <!-- <div>
+      <h1>Dynamic Content</h1>
+    </div> -->
+
+    <button id="btn">click me</button>
+
+    <script>
+      let div = document.createElement("div");
+      let h1 = document.createElement("h1");
+      h1.innerText = "Dynamic Content";
+      h1.style.backgroundColor = "teal";
+      h1.style.color = "#fff";
+      h1.style.padding = "12px";
+      h1.style.borderRadius = "8px";
+      h1.style.textAlign = "center";
+
+      div.appendChild(h1);
+      // console.log(div)
+      //   document.body.appendChild(div);
+
+      const btn = document.getElementById("btn");
+      console.log(body);
+
+    //   btn.addEventListener("click", function (e) {
+    //     // console.log(e.target)
+    //     document.body.appendChild(div);
+    //   });
+    </script>
+  </body>
+</html>

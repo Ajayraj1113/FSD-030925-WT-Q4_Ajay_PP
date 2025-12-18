@@ -1,0 +1,23 @@
+body {
+    background-color: slateblue 
+    ;
+}
+
+h2 {
+    background-color: white;
+}
+
+main{
+    background-color: blue;
+}
+
+
+header {
+    background-color: silver !important;
+}
+
+section {
+    padding: 20px;
+    margin: 20px;
+    border-radius: 12px;
+}

@@ -1,0 +1,50 @@
+.container {
+  margin: 50px;
+  height: 100vh;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 50px;
+}
+
+.left-section {
+  flex-basis: 45vw;
+}
+
+.left-section h1 {
+  text-align: center;
+  text-transform: capitalize;
+  margin-bottom: 20px;
+}
+
+.left-section p {
+  text-align: justify;
+  line-height: 1.6rem;
+  letter-spacing: 1px;
+  text-indent: 80px;
+  margin-bottom: 20px;
+}
+
+.left-section button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #2727db;
+  border-radius: 8px;
+  color: #fff;
+}
+
+.right-section {
+  flex-basis: 45vw;
+  padding-bottom: 40px;
+}
+
+.right-section img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+@media (width <=425px) {
+  .container {
+    flex-direction: column;
+  }
+}

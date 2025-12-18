@@ -1,0 +1,44 @@
+body {
+  background-color: beige;
+}
+
+.container {
+  border: 2px solid red;
+  /* height: 300px; */
+  display: flex;
+  /* flex-direction: ; */
+
+  /* flex-wrap: wrap; */
+  /* row-gap: 20px;
+    column-gap: 20px; */
+
+  /* gap: 20px; */
+
+  /* justify-content: center;
+    align-items: center; */
+  /* align-content: space-between; */
+}
+
+.box {
+  border: 2px solid green;
+  padding: 12px;
+  width: 100px;
+}
+
+#box-1 {
+  background-color: salmon;
+  /* order: 1; */
+  /* flex-grow: 1; */
+  /* flex-shrink: 2; */
+  /* flex-basis: 200px; */
+}
+
+#box-3 {
+  background-color: teal;
+  /* order: 1; */
+  /* flex-grow: 3; */
+  /* flex-shrink: 3; */
+}
+
+
+/* 8077185096 */
